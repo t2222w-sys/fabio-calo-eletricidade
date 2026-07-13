@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fábio Caló Eletricidade, Lda. | Obras, Manutenção e Sistemas de Segurança</title>
+  
+  <!-- Meta Tags SEO -->
+  <meta name="description" content="Especialistas em instalações elétricas eficientes, sustentáveis, postos de carregamento de veículos elétricos (VE), iluminação inteligente e sistemas de segurança avançados (deteção de intrusão, CCTV, Ajax) em Portugal.">
+  <meta name="keywords" content="eletricista, instalações elétricas, carregamento de veículos elétricos, sistemas de segurança, alarmes Ajax, CCTV, manutenção elétrica, Águas Santas, Porto, Fábio Caló Eletricidade">
+  <meta name="author" content="Fábio Caló Eletricidade, Lda.">
+  <meta property="og:title" content="Fábio Caló Eletricidade, Lda. | Instalações Elétricas e Segurança">
+  <meta property="og:description" content="Soluções elétricas e sistemas de segurança de máxima confiança para projetos residenciais, comerciais e industriais.">
+  <meta property="og:image" content="https://static.wixstatic.com/media/12dfec54c92d4869b1d17ffb39e85310.jpg/v1/fill/w_1200,h_630,al_c,q_85/Electrician.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/314be4_14b0be735413404e8c8dd2099eea9e58~mv2.png/v1/fill/w_32,h_32,al_c/logo.png">
+
+  <!-- Google Fonts (Inter & Outfit) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome para Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#241E1A',
+            brandGold: '#867134',
+            brandGoldLight: '#DCB43C',
+            brandNeutralLight: '#F8F6F4',
+            brandTaupe: '#A18B7D',
+            brandAreia: '#D0C5BE',
+          },
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            premium: '0 10px 30px -10px rgba(134, 113, 52, 0.15)',
+            glow: '0 0 20px rgba(220, 180, 60, 0.3)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Ficheiro de Estilos Customizados -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brandNeutralLight text-brandDark font-body antialiased selection:bg-brandGold selection:text-white">
+
+  <!-- ================= NAV BAR (FIXA NO TOPO) ================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-brandDark/95 backdrop-blur-md border-b border-brandGold/20 shadow-md transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logótipo -->
+        <a href="#inicio" class="flex items-center space-x-3 group">
+          <img src="https://static.wixstatic.com/media/314be4_14b0be735413404e8c8dd2099eea9e58~mv2.png/v1/fill/w_80,h_80,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.png" 
+               alt="FC Eletricidade Logótipo" 
+               class="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-white text-lg tracking-wider leading-none">FC ELETRICIDADE</span>
+            <span class="text-brandGold text-[10px] uppercase tracking-widest font-semibold mt-1">Fábio Caló Eletricidade, Lda.</span>
+          </div>
+        </a>
+
+        <!-- Links de Navegação (Desktop) -->
+        <nav class="hidden md:flex space-x-8">
+          <a href="#inicio" class="text-brandAreia hover:text-white font-medium text-sm transition-colors duration-200">Início</a>
+          <a href="#servicos" class="text-brandAreia hover:text-white font-medium text-sm transition-colors duration-200">Serviços</a>
+          <a href="#projetos" class="text-brandAreia hover:text-white font-medium text-sm transition-colors duration-200">Obras</a>
+          <a href="#sobre" class="text-brandAreia hover:text-white font-medium text-sm transition-colors duration-200">Sobre Nós</a>
+          <a href="#contacto" class="text-brandAreia hover:text-white font-medium text-sm transition-colors duration-200">Orçamento</a>
+        </nav>
+
+        <!-- Chamada Direta e Contacto Fixo (Destaque) -->
+        <div class="hidden lg:flex items-center space-x-4">
+          <a href="tel:220998078" class="flex items-center space-x-2 bg-brandGold hover:bg-brandGoldLight text-white px-5 py-2.5 rounded-full font-semibold text-sm tracking-wide shadow-md transition-all duration-300 transform hover:-translate-y-0.5">
+            <i class="fa-solid fa-phone text-xs animate-pulse"></i>
+            <span>LIGAR: 220 998 078</span>
+          </a>
+        </div>
+
+        <!-- Botão Menu Mobile -->
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" aria-label="Abrir Menu" class="text-brandAreia hover:text-white focus:outline-none p-2 rounded-lg transition-colors">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu de Navegação Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brandDark border-t border-brandGold/20 py-4 px-6 space-y-3 transition-all duration-300">
+      <a href="#inicio" class="block text-brandAreia hover:text-white font-medium text-base py-2 border-b border-white/5">Início</a>
+      <a href="#servicos" class="block text-brandAreia hover:text-white font-medium text-base py-2 border-b border-white/5">Serviços</a>
+      <a href="#projetos" class="block text-brandAreia hover:text-white font-medium text-base py-2 border-b border-white/5">Obras</a>
+      <a href="#sobre" class="block text-brandAreia hover:text-white font-medium text-base py-2 border-b border-white/5">Sobre Nós</a>
+      <a href="#contacto" class="block text-brandAreia hover:text-white font-medium text-base py-2">Orçamento</a>
+      <div class="pt-4 flex flex-col space-y-3">
+        <a href="tel:220998078" class="flex items-center justify-center space-x-2 bg-brandGold text-white py-3 rounded-full font-bold text-center">
+          <i class="fa-solid fa-phone"></i>
+          <span>Ligar Fixo: 220 998 078</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION (FIRST IMPACT) ================= -->
+  <section id="inicio" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-brandDark">
+    <!-- Imagem de Fundo de Alta Resolução Mapeada -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://static.wixstatic.com/media/12dfec54c92d4869b1d17ffb39e85310.jpg/v1/fill/w_1920,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Electrician.jpg" 
+           alt="Eletricista Profissional em Trabalho" 
+           class="w-full h-full object-cover object-center opacity-40 transform scale-105 transition-all duration-1000">
+      <div class="absolute inset-0 bg-gradient-to-r from-brandDark via-brandDark/85 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-brandDark via-transparent to-transparent"></div>
+    </div>
+
+    <!-- Conteúdo do Hero -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-24 flex flex-col justify-center h-full">
+      <div class="max-w-3xl">
+        
+        <!-- Sobretítulo/Eyebrow -->
+        <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-brandGoldLight bg-brandGold/15 border border-brandGold/40 uppercase mb-6 font-display">
+          <i class="fa-solid fa-bolt-lightning mr-2 text-xs"></i> Instalações & Manutenção
+        </span>
+
+        <!-- Título Principal Persuasivo -->
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+          Engenharia Elétrica & Segurança de <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandGoldLight to-brandGold">Máxima Confiança</span>
+        </h1>
+
+        <!-- Descrição Otimizada -->
+        <p class="text-brandAreia text-base sm:text-lg md:text-xl leading-relaxed mb-10 max-w-2xl font-light">
+          A <strong class="text-white font-semibold">FC Eletricidade, Lda.</strong> é especialista em instalações elétricas inteligentes, postos de carregamento de veículos elétricos (VE), iluminação sustentável e sistemas de segurança avançados. Atuamos com excelência técnica na construção civil e em subempreitadas para empresas e particulares.
+        </p>
+
+        <!-- Botões de Ação Imediata (Sempre Visíveis) -->
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6 items-stretch sm:items-center">
+          
+          <!-- Botão Ligar Agora (Fixo) -->
+          <a href="tel:220998078" class="flex items-center justify-center space-x-3 bg-brandGold hover:bg-brandGoldLight text-white px-8 py-4 rounded-full font-bold text-lg shadow-premium hover:shadow-glow hover:-translate-y-0.5 transition-all duration-300">
+            <i class="fa-solid fa-phone text-base"></i>
+            <span>LIGAR AGORA</span>
+          </a>
+
+          <!-- Botão Serviços (Âncora Suave) -->
+          <a href="#servicos" class="flex items-center justify-center space-x-2 border-2 border-brandAreia hover:border-brandGoldLight text-white hover:text-brandGoldLight px-8 py-4 rounded-full font-bold text-lg hover:-translate-y-0.5 transition-all duration-300">
+            <span>VER SERVIÇOS</span>
+            <i class="fa-solid fa-arrow-down text-sm"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Detalhes do Serviço no Fundo do Hero -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 md:mt-24 border-t border-brandAreia/10 pt-8">
+        <div class="flex items-center space-x-3">
+          <i class="fa-solid fa-shield-halved text-brandGold text-2xl"></i>
+          <span class="text-white text-sm font-medium tracking-wide">Sistemas Certificados</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <i class="fa-solid fa-clock text-brandGold text-2xl"></i>
+          <span class="text-white text-sm font-medium tracking-wide">Prazos Cumpridos</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <i class="fa-solid fa-award text-brandGold text-2xl"></i>
+          <span class="text-white text-sm font-medium tracking-wide">Equipa Credenciada</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <i class="fa-solid fa-leaf text-brandGold text-2xl"></i>
+          <span class="text-white text-sm font-medium tracking-wide">Foco em Sustentabilidade</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVIÇOS (COM IMAGENS ORIGINAIS) ================= -->
+  <section id="servicos" class="py-20 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho da Secção -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+        <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-3">O Que Fazemos</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brandDark tracking-tight mb-6">
+          Serviços Elétricos Especializados
+        </h2>
+        <div class="h-1.5 w-24 bg-brandGold mx-auto rounded-full mb-6"></div>
+        <p class="text-brandTaupe text-base sm:text-lg">
+          Soluções completas com padrões de segurança rigorosos e qualidade de execução profissional para a sua habitação, comércio ou empreendimento.
+        </p>
+      </div>
+
+      <!-- Grid de Serviços -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+
+        <!-- 1. Quadros Elétricos -->
+        <div class="bg-brandNeutralLight rounded-2xl overflow-hidden shadow-premium hover:shadow-2xl transition-all duration-300 group flex flex-col justify-between">
+          <div>
+            <div class="relative overflow-hidden h-64">
+              <img src="https://static.wixstatic.com/media/314be4_6c78be71561d4145a0b91c6f912c86b5~mv2.jpg/v1/fill/w_440,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/17895138400931634.jpg" 
+                   alt="Quadros Elétricos" 
+                   class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-brandDark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-2xl font-bold text-brandDark mb-4">Quadros Elétricos</h3>
+              <p class="text-brandTaupe mb-6 leading-relaxed">
+                Substituição, reparação e dimensionamento de quadros elétricos de acordo com as normas em vigor. Segurança e proteção contra sobrecargas para o seu imóvel, com a intervenção de profissionais qualificados.
+              </p>
+            </div>
+          </div>
+          <div class="px-8 pb-8">
+            <a href="https://wa.me/351916315291?text=Olá!%20Gostaria%20de%20obter%20um%20orçamento%20para%20substituição%20ou%20manutenção%20de%20Quadros%20Elétricos." 
+               target="_blank"
+               class="inline-flex items-center justify-center w-full bg-brandDark hover:bg-brandGold text-white font-bold py-3.5 px-6 rounded-lg transition-colors duration-300 text-sm tracking-wide">
+              <span>SOLICITAR VIA WHATSAPP</span>
+              <i class="fa-brands fa-whatsapp ml-2 text-base text-green-400"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Instalação de Iluminação -->
+        <div class="bg-brandNeutralLight rounded-2xl overflow-hidden shadow-premium hover:shadow-2xl transition-all duration-300 group flex flex-col justify-between">
+          <div>
+            <div class="relative overflow-hidden h-64">
+              <img src="https://static.wixstatic.com/media/314be4_86f46c735ffb4b009a6adbfcefdc5eb1~mv2.jpeg/v1/fill/w_440,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202021-04-05%20at%2014_04_25_jp.jpeg" 
+                   alt="Instalação de Iluminação" 
+                   class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-brandDark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-2xl font-bold text-brandDark mb-4">Instalação de Iluminação</h3>
+              <p class="text-brandTaupe mb-6 leading-relaxed">
+                Desenho técnico e montagem de sistemas de iluminação LED e soluções de domótica para máxima eficiência energética. Executamos projetos de iluminação interior, exterior e cénica com pontualidade e rigor.
+              </p>
+            </div>
+          </div>
+          <div class="px-8 pb-8">
+            <a href="https://wa.me/351916315291?text=Olá!%20Gostaria%20de%20obter%20um%20orçamento%20para%20Instalação%20de%20Iluminação." 
+               target="_blank"
+               class="inline-flex items-center justify-center w-full bg-brandDark hover:bg-brandGold text-white font-bold py-3.5 px-6 rounded-lg transition-colors duration-300 text-sm tracking-wide">
+              <span>SOLICITAR VIA WHATSAPP</span>
+              <i class="fa-brands fa-whatsapp ml-2 text-base text-green-400"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Carregamento de Veículos Elétricos -->
+        <div class="bg-brandNeutralLight rounded-2xl overflow-hidden shadow-premium hover:shadow-2xl transition-all duration-300 group flex flex-col justify-between">
+          <div>
+            <div class="relative overflow-hidden h-64">
+              <img src="https://static.wixstatic.com/media/314be4_8d74b024ef4647068a31da42757e98f4~mv2.jpg/v1/fill/w_440,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/18075540340250574_edited.jpg" 
+                   alt="Postos de Carregamento de Veículos Elétricos" 
+                   class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-brandDark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-2xl font-bold text-brandDark mb-4">Postos de Carregamento VE</h3>
+              <p class="text-brandTaupe mb-6 leading-relaxed">
+                Dimensionamento e instalação completa de postos de carregamento para veículos elétricos (Wallboxes) em garagens particulares, condomínios ou frotas empresariais. Projetos rápidos, eficientes e dentro do orçamento.
+              </p>
+            </div>
+          </div>
+          <div class="px-8 pb-8">
+            <a href="https://wa.me/351916315291?text=Olá!%20Gostaria%20de%20obter%20um%20orçamento%20para%20Postos%20de%20Carregamento%20de%20Veículos%20Elétricos%20(Wallbox)." 
+               target="_blank"
+               class="inline-flex items-center justify-center w-full bg-brandDark hover:bg-brandGold text-white font-bold py-3.5 px-6 rounded-lg transition-colors duration-300 text-sm tracking-wide">
+              <span>SOLICITAR VIA WHATSAPP</span>
+              <i class="fa-brands fa-whatsapp ml-2 text-base text-green-400"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. Sistema de Alarme Sem Fios -->
+        <div class="bg-brandNeutralLight rounded-2xl overflow-hidden shadow-premium hover:shadow-2xl transition-all duration-300 group flex flex-col justify-between">
+          <div>
+            <div class="relative overflow-hidden h-64">
+              <img src="https://static.wixstatic.com/media/314be4_9b41b5217cb840eea274dd6eaaee8c51~mv2.jpg/v1/fill/w_440,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/17858433134008288.jpg" 
+                   alt="Instalação de Sistema de Alarme" 
+                   class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-brandDark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-2xl font-bold text-brandDark mb-4">Sistemas de Alarme & CCTV</h3>
+              <p class="text-brandTaupe mb-6 leading-relaxed">
+                Segurança eletrónica de ponta com alarmes inteligentes sem fios (especialistas Ajax) e videovigilância (CCTV). Sistemas avançados de controlo de acessos, deteção de intrusão, gás e incêndio para máxima proteção.
+              </p>
+            </div>
+          </div>
+          <div class="px-8 pb-8">
+            <a href="https://wa.me/351916315291?text=Olá!%20Gostaria%20de%20obter%20um%20orçamento%20para%20Instalação%20de%20Sistemas%20de%20Alarme%20Sem%20Fios%20ou%20CCTV." 
+               target="_blank"
+               class="inline-flex items-center justify-center w-full bg-brandDark hover:bg-brandGold text-white font-bold py-3.5 px-6 rounded-lg transition-colors duration-300 text-sm tracking-wide">
+              <span>SOLICITAR VIA WHATSAPP</span>
+              <i class="fa-brands fa-whatsapp ml-2 text-base text-green-400"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VÍDEOS / PORTFÓLIO DE OBRAS ================= -->
+  <section id="projetos" class="py-20 md:py-32 bg-brandDark text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+        <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-3">Obras em Ação</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
+          Galeria de Projetos e Demonstrações
+        </h2>
+        <div class="h-1.5 w-24 bg-brandGold mx-auto rounded-full mb-6"></div>
+        <p class="text-brandAreia text-base sm:text-lg">
+          Veja com os seus próprios olhos a dedicação e o rigor técnico que colocamos em cada empreitada e instalação elétrica que executamos.
+        </p>
+      </div>
+
+      <!-- Grid de Vídeos / Projetos -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        
+        <!-- Vídeo 1: Obra -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-2xl border border-brandGold/15 bg-brandDark">
+          <div class="relative overflow-hidden h-80 lg:h-96">
+            <img src="https://static.wixstatic.com/media/314be4_d10dadd51bd84a1fb9a9d5363ad94aeef002.jpg/v1/fill/w_940,h_529,enc_auto/file.jpeg" 
+                 alt="Capa do Vídeo da Obra" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <div class="absolute inset-0 bg-brandDark/40 group-hover:bg-brandDark/25 transition-colors duration-300 flex items-center justify-center">
+              
+              <!-- Botão Play Estilizado -->
+              <button class="w-20 h-20 bg-brandGold/90 hover:bg-brandGoldLight text-white rounded-full flex items-center justify-center shadow-lg transition-all duration-300 transform group-hover:scale-110 group-hover:shadow-glow pointer-events-none">
+                <i class="fa-solid fa-play text-2xl ml-1"></i>
+              </button>
+            </div>
+            
+            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-brandDark via-brandDark/60 to-transparent">
+              <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-1">Construção Civil & Empreitadas</span>
+              <h3 class="font-display text-xl font-bold">Instalações Elétricas de Raiz</h3>
+            </div>
+          </div>
+          <div class="p-6 border-t border-brandGold/10 bg-brandDark/80">
+            <p class="text-brandAreia text-sm">
+              Demonstração do avanço de uma empreitada, focando no traçado de tubagens e infraestrutura de suporte para instalações elétricas integradas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Vídeo 2: Ajax -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-2xl border border-brandGold/15 bg-brandDark">
+          <div class="relative overflow-hidden h-80 lg:h-96">
+            <img src="https://static.wixstatic.com/media/314be4_a0259dc328ce43e58b3308568640f36bf002.jpg/v1/fill/w_940,h_529,enc_auto/file.jpeg" 
+                 alt="Capa do Vídeo de Sistema Ajax" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <div class="absolute inset-0 bg-brandDark/40 group-hover:bg-brandDark/25 transition-colors duration-300 flex items-center justify-center">
+              
+              <!-- Botão Play Estilizado -->
+              <button class="w-20 h-20 bg-brandGold/90 hover:bg-brandGoldLight text-white rounded-full flex items-center justify-center shadow-lg transition-all duration-300 transform group-hover:scale-110 group-hover:shadow-glow pointer-events-none">
+                <i class="fa-solid fa-play text-2xl ml-1"></i>
+              </button>
+            </div>
+
+            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-brandDark via-brandDark/60 to-transparent">
+              <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-1">Segurança Avançada</span>
+              <h3 class="font-display text-xl font-bold">Sistema de Alarme Ajax em Funcionamento</h3>
+            </div>
+          </div>
+          <div class="p-6 border-t border-brandGold/10 bg-brandDark/80">
+            <p class="text-brandAreia text-sm">
+              Apresentação detalhada da fiabilidade e da tecnologia por detrás dos alarmes sem fios Ajax, a marca líder de mercado em segurança eletrónica.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARCAS E PARCEIROS ================= -->
+  <section class="py-16 bg-brandNeutralLight border-y border-brandAreia/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block">Qualidade Certificada</span>
+        <h3 class="font-display text-sm font-semibold text-brandDark uppercase tracking-widest mt-2">Trabalhamos com marcas de referência mundial</h3>
+      </div>
+      
+      <!-- Logos de Marcas Parceiras -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center opacity-70 hover:opacity-100 transition-opacity duration-300">
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">SCHNEIDER</div>
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">LEGRAND</div>
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">HAGER</div>
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">EFAPEL</div>
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">SIEMENS</div>
+        <div class="font-display font-bold text-xl text-brandTaupe tracking-wider hover:text-brandGold transition-colors">AJAX SYSTEM</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE NÓS ================= -->
+  <section id="sobre" class="py-20 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        
+        <!-- Imagem do Eletricista em Trabalho -->
+        <div class="lg:col-span-5 relative group">
+          <div class="absolute -inset-4 bg-brandGold/10 rounded-2xl transform rotate-2 group-hover:rotate-0 transition-transform duration-500"></div>
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white z-10">
+            <img src="https://static.wixstatic.com/media/1089bfbc6e5a4907b01dff26e36ff8d4.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1089bfbc6e5a4907b01dff26e36ff8d4.jpg" 
+                 alt="Eletricista Fábio Caló no Trabalho" 
+                 class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-102">
+          </div>
+        </div>
+
+        <!-- Conteúdo do Sobre Nós -->
+        <div class="lg:col-span-7">
+          <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-3">Quem Somos</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brandDark tracking-tight mb-8">
+            Compromisso com a Excelência e Eficiência
+          </h2>
+          <div class="h-1.5 w-20 bg-brandGold rounded-full mb-8"></div>
+          
+          <div class="space-y-6 text-brandTaupe text-base sm:text-lg leading-relaxed">
+            <p>
+              A <strong class="text-brandDark font-semibold">Fábio Caló Eletricidade, Lda.</strong> nasceu com um foco claro: oferecer soluções elétricas robustas, inovadoras e duradouras para responder às exigências de um mercado em constante evolução tecnológica.
+            </p>
+            <p>
+              Temos um orgulho imenso na qualidade do serviço que entregamos, garantindo que cada cabo instalado, quadro configurado ou sistema de segurança ativado respeita rigorosamente as normas técnicas. Pautamo-nos pela máxima seriedade, pelo cumprimento estrito de prazos e pela transparência.
+            </p>
+            <p>
+              Seja para um carregador de veículo elétrico de última geração na sua garagem ou para a coordenação de instalações elétricas completas em subempreitadas de construção civil, pode contar com o nosso conhecimento técnico para resolver os seus desafios sem preocupações.
+            </p>
+          </div>
+
+          <!-- Estatísticas -->
+          <div class="grid grid-cols-3 gap-6 mt-10 border-t border-brandAreia/20 pt-8">
+            <div>
+              <span class="font-display text-3xl sm:text-4xl font-extrabold text-brandGold block">100%</span>
+              <span class="text-brandTaupe text-xs sm:text-sm">Clientes Satisfeitos</span>
+            </div>
+            <div>
+              <span class="font-display text-3xl sm:text-4xl font-extrabold text-brandGold block">AJAX</span>
+              <span class="text-brandTaupe text-xs sm:text-sm">Parceiro Oficial</span>
+            </div>
+            <div>
+              <span class="font-display text-3xl sm:text-4xl font-extrabold text-brandGold block">VE</span>
+              <span class="text-brandTaupe text-xs sm:text-sm">Especialista de Carregamento</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ORÇAMENTO & CONTACTO ================= -->
+  <section id="contacto" class="py-20 md:py-32 bg-brandNeutralLight relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Cabeçalho -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+        <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-3">Orçamentos</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brandDark tracking-tight mb-6">
+          Solicite um Orçamento sem Compromisso
+        </h2>
+        <div class="h-1.5 w-24 bg-brandGold mx-auto rounded-full mb-6"></div>
+        <p class="text-brandTaupe text-base sm:text-lg">
+          Diga-nos o que necessita e a nossa equipa irá analisar e preparar uma proposta ajustada às suas necessidades específicas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Informações de Contacto -->
+        <div class="lg:col-span-5 bg-brandDark text-white p-8 sm:p-10 rounded-2xl shadow-premium border border-brandGold/15 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl font-bold mb-6">Dados de Contacto</h3>
+            <p class="text-brandAreia text-sm leading-relaxed mb-8">
+              Estamos inteiramente disponíveis para esclarecer qualquer dúvida ou agendar uma visita técnica ao local do projeto.
+            </p>
+
+            <div class="space-y-6">
+              
+              <!-- Morada -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 bg-brandGold/20 border border-brandGold/40 rounded-full flex items-center justify-center flex-shrink-0 text-brandGoldLight">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm">Endereço Postal</h4>
+                  <p class="text-brandAreia text-sm mt-1">Rua Bairristas do Formigueiro, 38<br>4425-030 Águas Santas, Portugal</p>
+                </div>
+              </div>
+
+              <!-- Telefones -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 bg-brandGold/20 border border-brandGold/40 rounded-full flex items-center justify-center flex-shrink-0 text-brandGoldLight">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm">Telefone de Contato</h4>
+                  <p class="text-brandAreia text-sm mt-1">
+                    <a href="tel:220998078" class="hover:text-brandGoldLight transition-colors">Rede Fixa: 220 998 078</a><br>
+                    <a href="tel:+351916315291" class="hover:text-brandGoldLight transition-colors">Telemóvel: +351 916 315 291</a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Emails -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 bg-brandGold/20 border border-brandGold/40 rounded-full flex items-center justify-center flex-shrink-0 text-brandGoldLight">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm">Correio Eletrónico</h4>
+                  <p class="text-brandAreia text-sm mt-1">
+                    <a href="mailto:geral@fceletricidade.com" class="hover:text-brandGoldLight transition-colors">geral@fceletricidade.com</a><br>
+                    <a href="mailto:fabio.calo@hotmail.com" class="hover:text-brandGoldLight transition-colors">fabio.calo@hotmail.com</a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Redes Sociais -->
+          <div class="mt-12 pt-8 border-t border-brandAreia/10 flex items-center space-x-4">
+            <a href="https://instagram.com/fabio_calo_eletricidade?igshid=qpplc4wu454r" target="_blank" class="w-10 h-10 bg-brandGold/20 hover:bg-brandGold text-white rounded-full flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-instagram text-lg"></i>
+            </a>
+            <a href="https://maps.google.com/?cid=107077858481901250" target="_blank" class="w-10 h-10 bg-brandGold/20 hover:bg-brandGold text-white rounded-full flex items-center justify-center transition-colors">
+              <i class="fa-solid fa-location-arrow text-lg"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl shadow-premium border border-brandAreia/20">
+          <h3 class="font-display text-2xl font-bold text-brandDark mb-6">Pedir Informações</h3>
+          
+          <form id="orcamento-form" class="space-y-6">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Nome -->
+              <div>
+                <label for="name" class="block text-xs font-bold text-brandDark uppercase tracking-wider mb-2">Nome Completo</label>
+                <input type="text" id="name" required class="w-full px-4 py-3 bg-brandNeutralLight border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors" placeholder="Ex: João Silva">
+              </div>
+              
+              <!-- Telemóvel -->
+              <div>
+                <label for="phone" class="block text-xs font-bold text-brandDark uppercase tracking-wider mb-2">Telemóvel / Telefone</label>
+                <input type="tel" id="phone" required class="w-full px-4 py-3 bg-brandNeutralLight border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors" placeholder="Ex: 912 345 678">
+              </div>
+            </div>
+
+            <!-- Email e Assunto -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="email" class="block text-xs font-bold text-brandDark uppercase tracking-wider mb-2">E-mail</label>
+                <input type="email" id="email" required class="w-full px-4 py-3 bg-brandNeutralLight border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors" placeholder="Ex: silva@exemplo.com">
+              </div>
+              
+              <!-- Tipo de Serviço -->
+              <div>
+                <label for="service-type" class="block text-xs font-bold text-brandDark uppercase tracking-wider mb-2">Tipo de Serviço Pretendido</label>
+                <select id="service-type" required class="w-full px-4 py-3 bg-brandNeutralLight border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors">
+                  <option value="">Selecione uma opção...</option>
+                  <option value="quadros">Quadros Elétricos</option>
+                  <option value="iluminacao">Instalação de Iluminação</option>
+                  <option value="veiculos">Postos de Carregamento VE</option>
+                  <option value="alarmes">Sistemas de Alarme / Segurança</option>
+                  <option value="outro">Outro Projeto Elétrico</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Mensagem -->
+            <div>
+              <label for="message" class="block text-xs font-bold text-brandDark uppercase tracking-wider mb-2">Mensagem / Detalhes do Pedido</label>
+              <textarea id="message" required rows="4" class="w-full px-4 py-3 bg-brandNeutralLight border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors resize-none" placeholder="Descreva brevemente o seu projeto ou necessidade..."></textarea>
+            </div>
+
+            <!-- Botão Enviar -->
+            <button type="submit" class="w-full bg-brandGold hover:bg-brandGoldLight text-white font-bold py-4 px-6 rounded-lg transition-all duration-300 shadow-md tracking-wider">
+              ENVIAR PEDIDO DE ORÇAMENTO
+            </button>
+            
+            <!-- Toast de Sucesso -->
+            <div id="form-success" class="hidden bg-green-50 border border-green-200 text-green-800 p-4 rounded-lg flex items-center space-x-3 mt-4">
+              <i class="fa-solid fa-circle-check text-green-500 text-lg"></i>
+              <span>Obrigado pelo seu contacto! O seu pedido foi enviado com sucesso e entraremos em contacto brevemente.</span>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTEMUNHOS & FEEDBACK ================= -->
+  <section id="feedback" class="py-20 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+        <span class="text-brandGold font-bold text-xs uppercase tracking-widest font-display block mb-3">Avaliações</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brandDark tracking-tight mb-6">
+          A Opinião dos Nossos Clientes
+        </h2>
+        <div class="h-1.5 w-24 bg-brandGold mx-auto rounded-full mb-6"></div>
+      </div>
+
+      <!-- Testemunhos -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        
+        <!-- Card 1 -->
+        <div class="bg-brandNeutralLight p-8 rounded-2xl shadow-premium border border-brandAreia/20 relative">
+          <i class="fa-solid fa-quote-left text-brandGold/20 text-5xl absolute top-6 right-8"></i>
+          <div class="flex items-center space-x-1 text-brandGoldLight mb-4">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-brandTaupe text-sm leading-relaxed mb-6 italic">
+            "Excelente serviço na instalação de um carregador inteligente para o meu veículo elétrico na garagem. O Fábio foi extremamente profissional, cumpriu o orçamento acordado e explicou perfeitamente o funcionamento do equipamento."
+          </p>
+          <div class="border-t border-brandAreia/20 pt-4">
+            <h4 class="font-bold text-sm text-brandDark">Manuel Pereira</h4>
+            <span class="text-brandTaupe text-[11px] uppercase tracking-wider">Cliente Particular (Porto)</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-brandNeutralLight p-8 rounded-2xl shadow-premium border border-brandAreia/20 relative">
+          <i class="fa-solid fa-quote-left text-brandGold/20 text-5xl absolute top-6 right-8"></i>
+          <div class="flex items-center space-x-1 text-brandGoldLight mb-4">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-brandTaupe text-sm leading-relaxed mb-6 italic">
+            "Trabalhamos frequentemente com a FC Eletricidade em subempreitadas elétricas nas nossas obras de reabilitação. O trabalho de traçado de calhas e montagem de quadros é sempre imaculado. Recomendo sem qualquer hesitação."
+          </p>
+          <div class="border-t border-brandAreia/20 pt-4">
+            <h4 class="font-bold text-sm text-brandDark">Eng. Carlos Santos</h4>
+            <span class="text-brandTaupe text-[11px] uppercase tracking-wider">Diretor de Obra (Santos & Silva, Lda)</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-brandNeutralLight p-8 rounded-2xl shadow-premium border border-brandAreia/20 relative">
+          <i class="fa-solid fa-quote-left text-brandGold/20 text-5xl absolute top-6 right-8"></i>
+          <div class="flex items-center space-x-1 text-brandGoldLight mb-4">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-brandTaupe text-sm leading-relaxed mb-6 italic">
+            "Substituímos todo o sistema de segurança e alarmes no nosso armazém comercial. A instalação da tecnologia sem fios Ajax foi executada com enorme eficácia e rapidez, sem interferir no nosso trabalho diário."
+          </p>
+          <div class="border-t border-brandAreia/20 pt-4">
+            <h4 class="font-bold text-sm text-brandDark">Rita Moura</h4>
+            <span class="text-brandTaupe text-[11px] uppercase tracking-wider">Gestora de Logística</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Envie o seu feedback -->
+      <div class="bg-brandNeutralLight p-8 sm:p-10 rounded-2xl shadow-premium border border-brandAreia/20 max-w-2xl mx-auto">
+        <h3 class="font-display text-xl font-bold text-brandDark text-center mb-6">Como foi a sua experiência com a nossa equipa?</h3>
+        
+        <form id="feedback-form" class="space-y-6">
+          <div class="flex items-center justify-center space-x-12 mb-6">
+            <label class="flex items-center space-x-3 cursor-pointer group">
+              <input type="radio" name="recommend" value="sim" required class="w-5 h-5 text-brandGold focus:ring-brandGold border-brandAreia/40">
+              <span class="text-brandDark font-medium group-hover:text-brandGold transition-colors">Recomendaria aos amigos</span>
+            </label>
+            <label class="flex items-center space-x-3 cursor-pointer group">
+              <input type="radio" name="recommend" value="nao" required class="w-5 h-5 text-brandGold focus:ring-brandGold border-brandAreia/40">
+              <span class="text-brandDark font-medium group-hover:text-brandGold transition-colors">Não recomendaria</span>
+            </label>
+          </div>
+          
+          <div>
+            <textarea id="feedback-text" required rows="3" class="w-full px-4 py-3 bg-white border border-brandAreia/40 rounded-lg text-brandDark focus:outline-none focus:border-brandGold transition-colors resize-none" placeholder="Escreva aqui brevemente o seu testemunho..."></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-brandDark hover:bg-brandGold text-white font-bold py-3 px-6 rounded-lg transition-all duration-300">
+            ENVIAR AVALIAÇÃO
+          </button>
+          
+          <div id="feedback-success" class="hidden bg-green-50 border border-green-200 text-green-800 p-4 rounded-lg flex items-center space-x-3 mt-4">
+            <i class="fa-solid fa-circle-check text-green-500 text-lg"></i>
+            <span>Agradecemos o seu testemunho! O seu feedback é crucial para melhorarmos continuamente.</span>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brandDark text-brandAreia pt-16 pb-8 border-t border-brandGold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        
+        <!-- Coluna 1 -->
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center space-x-3">
+            <img src="https://static.wixstatic.com/media/314be4_14b0be735413404e8c8dd2099eea9e58~mv2.png/v1/fill/w_80,h_80,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.png" 
+                 alt="FC Eletricidade Logótipo" 
+                 class="h-10 w-auto object-contain">
+            <span class="font-display font-bold text-white text-lg tracking-wider">FC ELETRICIDADE, LDA.</span>
+          </div>
+          <p class="text-xs leading-relaxed max-w-sm">
+            Especialistas em instalações elétricas integradas, sistemas de carregamento sustentável para veículos elétricos e segurança residencial e empresarial com tecnologia de ponta. Atuamos com equipas em subempreitadas no setor da construção civil.
+          </p>
+        </div>
+
+        <!-- Coluna 2 -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-6">Links Rápidos</h4>
+          <ul class="space-y-3 text-xs">
+            <li><a href="#inicio" class="hover:text-brandGoldLight transition-colors">Início</a></li>
+            <li><a href="#servicos" class="hover:text-brandGoldLight transition-colors">Serviços</a></li>
+            <li><a href="#projetos" class="hover:text-brandGoldLight transition-colors">Portfólio / Vídeos</a></li>
+            <li><a href="#sobre" class="hover:text-brandGoldLight transition-colors">Sobre Nós</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3 -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-6">Contacto Oficial</h4>
+          <p class="text-xs leading-relaxed">
+            Rua Bairristas do Formigueiro, 38<br>
+            4425-030 Águas Santas, Portugal<br><br>
+            <a href="tel:220998078" class="block hover:text-brandGoldLight transition-colors">Fixo: 220 998 078</a>
+            <a href="tel:+351916315291" class="block hover:text-brandGoldLight transition-colors">Telemóvel: +351 916 315 291</a>
+            <a href="mailto:geral@fceletricidade.com" class="block hover:text-brandGoldLight transition-colors mt-2">geral@fceletricidade.com</a>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Direitos de Autor -->
+      <div class="border-t border-brandAreia/10 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+        <p>© 2026 Fábio Caló Eletricidade, Lda. Todos os direitos reservados.</p>
+        <p class="mt-4 md:mt-0 text-brandTaupe">
+          Custo de chamada para a rede fixa nacional ou rede móvel nacional, consoante o terminal utilizado.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÃO WHATSAPP FLUTUANTE ================= -->
+  <a href="https://wa.me/351916315291?text=Olá!%20Gostaria%20de%20solicitar%20informações%20ou%20um%20orçamento%20para%20serviços%20de%20eletricidade." 
+     target="_blank" 
+     aria-label="Falar pelo WhatsApp"
+     class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center shadow-lg z-50 transition-all duration-300 transform hover:scale-110 hover:rotate-6 group">
+    
+    <!-- Efeito de pulsação suave em anel -->
+    <span class="absolute inset-0 rounded-full bg-green-500/30 animate-ping group-hover:animate-none"></span>
+    
+    <!-- Ícone -->
+    <i class="fa-brands fa-whatsapp text-3xl relative z-10"></i>
+  </a>
+
+  <!-- Ficheiro JavaScript Customizado -->
+  <script src="script.js"></script>
+</body>
+</html>
